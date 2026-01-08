@@ -1,0 +1,94 @@
+.comunidad-wrapper {
+    min-height: 100vh;
+    background-color: #f8fafc;
+}
+
+.comunidad-main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+.comunidad-header {
+    margin-bottom: 3rem;
+    text-align: center;
+}
+
+.comunidad-header h1 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: #0f172a;
+    margin-bottom: 0.5rem;
+    letter-spacing: -1px;
+}
+
+.comunidad-header p {
+    font-size: 1.1rem;
+    color: #64748b;
+    font-weight: 500;
+}
+
+/* Community Grid */
+.community-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+/* Empty State & Loading */
+.community-empty,
+.community-loading,
+.community-error {
+    text-align: center;
+    padding: 5rem 2rem;
+    background: white;
+    border-radius: 24px;
+    border: 1px solid #f1f5f9;
+}
+
+.community-empty .empty-icon {
+    font-size: 4rem;
+    margin-bottom: 1.5rem;
+    opacity: 0.5;
+}
+
+.community-empty h3 {
+    font-size: 1.5rem;
+    color: #0f172a;
+    margin-bottom: 0.5rem;
+}
+
+.community-empty p {
+    color: #64748b;
+}
+
+.loader-premium {
+    width: 48px;
+    height: 48px;
+    border: 4px solid #f1f5f9;
+    border-top: 4px solid #6366f1;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin: 0 auto 1.5rem;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@media (max-width: 640px) {
+    .comunidad-main {
+        padding: 1rem;
+    }
+
+    .community-grid {
+        grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+        gap: 1.5rem;
+    }
+
+    .card-cover-wrapper {
+        height: 320px;
+    }
+}
